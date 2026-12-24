@@ -1,0 +1,15 @@
+# Configuration locale et secrets
+/.env.local
+/.env.local.php
+/.env.*.local
+
+# Fichiers téléchargés ou générés
+/vendor/
+/var/
+/public/bundles/
+
+# Fichiers de l'éditeur et de Windows
+/.vscode/
+/.idea/
+Thumbs.db
+*.log
