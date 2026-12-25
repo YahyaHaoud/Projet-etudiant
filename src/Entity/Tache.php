@@ -32,6 +32,10 @@ class Tache
     #[ORM\ManyToOne(inversedBy: 'taches')]
     private ?Etudiant $responsable = null;
 
+    #[ORM\ManyToOne(inversedBy: 'taches')]
+    #[ORM\JoinColumn(nullable: false)]
+    private ?projet $projet = null;
+
     public function getId(): ?int
     {
         return $this->id;
@@ -105,6 +109,18 @@ class Tache
     public function setResponsable(?Etudiant $responsable): static
     {
         $this->responsable = $responsable;
+
+        return $this;
+    }
+
+    public function getProjet(): ?projet
+    {
+        return $this->projet;
+    }
+
+    public function setProjet(?projet $projet): static
+    {
+        $this->projet = $projet;
 
         return $this;
     }
