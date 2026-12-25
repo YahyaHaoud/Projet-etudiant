@@ -34,7 +34,7 @@ class Tache
 
     #[ORM\ManyToOne(inversedBy: 'taches')]
     #[ORM\JoinColumn(nullable: false)]
-    private ?projet $projet = null;
+    private ?Projet $projet = null;
 
     public function getId(): ?int
     {
@@ -113,12 +113,12 @@ class Tache
         return $this;
     }
 
-    public function getProjet(): ?projet
+    public function getProjet(): ?Projet
     {
         return $this->projet;
     }
 
-    public function setProjet(?projet $projet): static
+    public function setProjet(?Projet $projet): static
     {
         $this->projet = $projet;
 
